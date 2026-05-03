@@ -1,0 +1,49 @@
+src/
+│
+├── agentic_rag/                  # ← Package root
+│   ├── __init__.py
+│   ├── config.py                 # Configs & environment variables
+│   ├── main.py                   # Entry point for CLI or script
+│
+│   ├── agents/                   # Agent orchestration & control logic
+│   │   ├── __init__.py
+│   │   ├── agent.py              # Graph logic or LangGraph agent
+│   │   └── decision.py           # Node for deciding tool usage
+│
+│   ├── retriever/                # Document loaders, chunkers, retrievers
+│   │   ├── __init__.py
+│   │   ├── loader.py             # Load files, web, PDFs
+│   │   ├── chunker.py            # Splitting logic
+│   │   └── retriever.py          # Vector DB, tools
+│
+│   ├── evaluator/                # Relevance grading, reranking, etc.
+│   │   ├── __init__.py
+│   │   └── grader.py             # LLM-based relevance scoring
+│
+│   ├── llm/                      # LLM integration
+│   │   ├── __init__.py
+│   │   └── models.py             # LLM loading (OpenAI, Claude, etc.)
+│
+│   ├── prompts/                  # Prompt templates for each step
+│   │   ├── __init__.py
+│   │   └── templates.py          # System prompts, grading prompts, etc.
+│
+│   ├── utils/                    # Shared utilities
+│   │   ├── __init__.py
+│   │   ├── logger.py             # Standardized logging setup
+│   │   └── helpers.py            # Any helpers
+│
+├── tests/                        # Unit & integration tests
+│   ├── __init__.py
+│   ├── test_agent.py
+│   ├── test_retriever.py
+│   └── test_grader.py
+│
+├── data/                         # Sample or test documents
+│   └── sample.txt
+│
+├── .env                          # Environment variables
+├── requirements.txt              # Runtime dependencies
+├── pyproject.toml                # Package metadata (PEP 621)
+├── setup.cfg                     # Optional, for tool configs
+└── README.md
